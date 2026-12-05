@@ -1,45 +1,22 @@
-### Hi there, I'm [Andrey Semochkin!](https://github.com/deepch) 👋
+# Andrey Semochkin
 
-My main programming languages are:
+I build video streaming systems. A camera speaks RTSP. I turn that into something a browser, a player, or YouTube can actually show: WebRTC, HLS, fMP4 over WebSocket, MJPEG, RTMP.
 
-  - Go(lang)
+Go is the language I reach for. PHP, JavaScript, Python, C, and bash show up when the job needs them.
 
-My second programming languages are:
+Streaming work, write me: [andreydeepweb@gmail.com](mailto:andreydeepweb@gmail.com) · [LinkedIn](https://www.linkedin.com/in/deepch/)
 
-  - PHP
-  - JS
-  - Python
-  - C
-  - Bash
-  
-  If you have an interesting job write me by email or skype deepweb2
-  
-  Examples of working with video on golang
-  
-  - [RTSPtoWeb](https://github.com/deepch/RTSPtoWeb) 
-  - [RTSPtoWebRTC](https://github.com/deepch/RTSPtoWebRTC) 
-  - [RTSPtoWSMP4f](https://github.com/deepch/RTSPtoWSMP4f)  
-  - [RTSPtoImage](https://github.com/deepch/RTSPtoImage) 
-  - [RTSPtoHLS](https://github.com/deepch/RTSPtoHLS) 
-  - [RTSPtoHLSLL](https://github.com/deepch/RTSPtoHLSLL)
-  - [DVRIPtoWebRTC](https://github.com/deepch/DVRIPtoWebRTC)
-  - [RTSPtoRTMP](https://github.com/deepch/RTSPtoRTMP) - YouTube or Twitch
-[![Ido's github stats](https://github-readme-stats.vercel.app/api?username=deepch&PAT_1)](https://github.com/anuraghazra/github-readme-stats)
-<!--
-**deepch/deepch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## The projects people star
 
-Here are some ideas to get you started:
+| | What it does | Stars |
+|---|---|---:|
+| [RTSPtoWebRTC](https://github.com/deepch/RTSPtoWebRTC) | RTSP into the browser over WebRTC | 1,789 |
+| [RTSPtoWeb](https://github.com/deepch/RTSPtoWeb) | RTSP straight onto a web page | 1,702 |
+| [vdk](https://github.com/deepch/vdk) | Libraries behind the streams: RTSP, RTMP, MP4, MPEG-TS, DASH, WebRTC | 483 |
+| [RTSPtoWSMP4f](https://github.com/deepch/RTSPtoWSMP4f) | fMP4 over WebSocket, played with MSE | 282 |
+| [RTSPtoHLS](https://github.com/deepch/RTSPtoHLS) | HLS from an RTSP camera | 102 |
+| [RTSPtoImage](https://github.com/deepch/RTSPtoImage) | A JPEG poster or an MJPEG stream | 49 |
+| [RTSPtoHLSLL](https://github.com/deepch/RTSPtoHLSLL) | Low-latency HLS on MP4 segments | 40 |
+| [RTSPtoRTMP](https://github.com/deepch/RTSPtoRTMP) | A camera, out to YouTube or Twitch | 38 |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<p align="center">Loved the project? Please consider <a href="https://www.paypal.me/AndreySemochkin">donating</a> to help it improve!
-  
-#### ps. I hope you don't think all Russians are bad ;(, i am also against the war.
+Together that is about 4,500 stars. [DVRIPtoWebRTC](https://github.com/deepch/DVRIPtoWebRTC) is the same idea for DVRIP cameras.
