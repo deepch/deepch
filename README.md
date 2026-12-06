@@ -18,5 +18,7 @@ Streaming work, write me: [andreydeepweb@gmail.com](mailto:andreydeepweb@gmail.c
 | [RTSPtoImage](https://github.com/deepch/RTSPtoImage) | A JPEG poster or an MJPEG stream | 49 |
 | [RTSPtoHLSLL](https://github.com/deepch/RTSPtoHLSLL) | Low-latency HLS on MP4 segments | 40 |
 | [RTSPtoRTMP](https://github.com/deepch/RTSPtoRTMP) | A camera, out to YouTube or Twitch | 38 |
+| [DVRIPtoWebRTC](https://github.com/deepch/DVRIPtoWebRTC) | DVRIP into the browser over WebRTC | 9 |
+| [RTMPtoWebRTC](https://github.com/deepch/RTMPtoWebRTC) | RTMP into the browser over WebRTC | 9 |
 
-Together that is about 4,500 stars. [DVRIPtoWebRTC](https://github.com/deepch/DVRIPtoWebRTC) is the same idea for DVRIP cameras.
+Together that is about 4,500 stars.
