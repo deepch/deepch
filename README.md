@@ -6,6 +6,16 @@ Go is the language I reach for. PHP, JavaScript, Python, C, and bash show up whe
 
 Streaming work, write me: [andreydeepweb@gmail.com](mailto:andreydeepweb@gmail.com) · [LinkedIn](https://www.linkedin.com/in/deepch/)
 
+## New: WebRTC ingest and playback over WHIP and WHEP
+
+| | What it does |
+|---|---|
+| [WHIPtoRTSP](https://github.com/deepch/WHIPtoRTSP) | Publish from OBS over WHIP, watch as RTSP |
+| [RTSPtoWHEP](https://github.com/deepch/RTSPtoWHEP) | RTSP cameras served over WHEP |
+| [WHIPtoHLS](https://github.com/deepch/WHIPtoHLS) | WHIP in from OBS or a browser, HLS out |
+
+Each is one Go binary on [vdk](https://github.com/deepch/vdk), no ffmpeg.
+
 ## The projects people star
 
 | | What it does | Stars |
