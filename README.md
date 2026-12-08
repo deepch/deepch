@@ -30,5 +30,6 @@ Each is one Go binary on [vdk](https://github.com/deepch/vdk), no ffmpeg.
 | [RTSPtoRTMP](https://github.com/deepch/RTSPtoRTMP) | A camera, out to YouTube or Twitch | 38 |
 | [DVRIPtoWebRTC](https://github.com/deepch/DVRIPtoWebRTC) | DVRIP into the browser over WebRTC | 9 |
 | [RTMPtoWebRTC](https://github.com/deepch/RTMPtoWebRTC) | RTMP into the browser over WebRTC | 9 |
+| [onvif](https://github.com/deepch/onvif) | ONVIF cameras from Go: device, media, events, and PTZ | 3 |
 
 Together that is about 4,500 stars.
