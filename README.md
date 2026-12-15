@@ -70,6 +70,7 @@ flowchart LR
 | [DVRIPtoWebRTC](https://github.com/deepch/DVRIPtoWebRTC) | DVRIP recorders in the browser over WebRTC | 9 |
 | [RTMPtoWebRTC](https://github.com/deepch/RTMPtoWebRTC) | RTMP into the browser over WebRTC | 9 |
 | [onvif](https://github.com/deepch/onvif) | A complete ONVIF client for Go: all services, events, Media and Media2 | 3 |
+| [mp4-recovery-tools](https://github.com/deepch/mp4-recovery-tools) | Repairs a broken MP4 and reports what was dropped | 1 |
 
 ---
 
