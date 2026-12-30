@@ -7,7 +7,6 @@ Over twenty years I have designed more than a thousand systems and applications,
 ![WebRTC](https://img.shields.io/badge/WebRTC-WHIP%20%2F%20WHEP-333?logo=webrtc)
 ![RTSP](https://img.shields.io/badge/RTSP-ONVIF-555)
 ![AI-first](https://img.shields.io/badge/AI--first-on%20the%20live%20path-8A2BE2)
-![Stars](https://img.shields.io/badge/stars-~4.5k-yellow?logo=github)
 
 ---
 
@@ -40,14 +39,9 @@ flowchart LR
 
 ### About these repositories
 
-**These repositories are for learning, not production.** They show the same ideas at a small scale:
+The projects below are learning resources. Most streaming servers forward compressed tracks in one Go binary. RTSPtoImage uses FFmpeg for decoding. See each project for its build requirements, supported codecs and network setup.
 
-- **One Go binary**, no ffmpeg or GStreamer
-- **No transcoding** where none is needed
-- **WebRTC through WHIP and WHEP**
-- **The stream goes straight into the browser**
-
-#### New: WebRTC ingest and playback over WHIP / WHEP
+#### WebRTC ingest and playback over WHIP and WHEP
 
 | | What it does |
 |---|---|
@@ -55,22 +49,29 @@ flowchart LR
 | [RTSPtoWHEP](https://github.com/deepch/RTSPtoWHEP) | RTSP cameras served over WHEP |
 | [WHIPtoHLS](https://github.com/deepch/WHIPtoHLS) | WHIP in from OBS or a browser, HLS out |
 
-#### The projects people star
+#### Streaming servers and tools
 
-| | What it does | Stars |
-|---|---|---:|
-| [RTSPtoWebRTC](https://github.com/deepch/RTSPtoWebRTC) | RTSP into the browser over WebRTC | 1,792 |
-| [RTSPtoWeb](https://github.com/deepch/RTSPtoWeb) | RTSP on a web page as MSE, WebRTC, or HLS | 1,704 |
-| [vdk](https://github.com/deepch/vdk) | The libraries behind the streams: RTSP, RTMP, SRT, MP4, MPEG-TS, WebRTC | 484 |
-| [RTSPtoWSMP4f](https://github.com/deepch/RTSPtoWSMP4f) | fMP4 over WebSocket, played with MSE | 283 |
-| [RTSPtoHLS](https://github.com/deepch/RTSPtoHLS) | HLS from an RTSP camera | 102 |
-| [RTSPtoImage](https://github.com/deepch/RTSPtoImage) | A JPEG still or an MJPEG stream | 49 |
-| [RTSPtoHLSLL](https://github.com/deepch/RTSPtoHLSLL) | Low-latency HLS on fMP4 segments | 40 |
-| [RTSPtoRTMP](https://github.com/deepch/RTSPtoRTMP) | A camera, out to YouTube or Twitch | 38 |
-| [DVRIPtoWebRTC](https://github.com/deepch/DVRIPtoWebRTC) | DVRIP recorders in the browser over WebRTC | 9 |
-| [RTMPtoWebRTC](https://github.com/deepch/RTMPtoWebRTC) | RTMP into the browser over WebRTC | 9 |
-| [onvif](https://github.com/deepch/onvif) | A complete ONVIF client for Go: all services, events, Media and Media2 | 3 |
-| [mp4-recovery-tools](https://github.com/deepch/mp4-recovery-tools) | Repairs a broken MP4 and reports what was dropped | 1 |
+| Project | What it does |
+|---|---|
+| [RTSPtoWebRTC](https://github.com/deepch/RTSPtoWebRTC) | RTSP into the browser over WebRTC |
+| [RTSPtoWeb](https://github.com/deepch/RTSPtoWeb) | RTSP on a web page as MSE, WebRTC, or HLS |
+| [RTSPtoWSMP4f](https://github.com/deepch/RTSPtoWSMP4f) | fMP4 over WebSocket, played with MSE |
+| [RTSPtoHLS](https://github.com/deepch/RTSPtoHLS) | HLS from an RTSP camera |
+| [RTSPtoImage](https://github.com/deepch/RTSPtoImage) | A JPEG still or an MJPEG stream |
+| [RTSPtoHLSLL](https://github.com/deepch/RTSPtoHLSLL) | Low-latency HLS on fMP4 segments |
+| [RTSPtoRTMP](https://github.com/deepch/RTSPtoRTMP) | A camera, out to YouTube or Twitch |
+| [DVRIPtoWebRTC](https://github.com/deepch/DVRIPtoWebRTC) | DVRIP recorders in the browser over WebRTC |
+| [RTMPtoWebRTC](https://github.com/deepch/RTMPtoWebRTC) | RTMP into the browser over WebRTC |
+| [SRTtoWebRTC](https://github.com/deepch/SRTtoWebRTC) | SRT ingest in listener or caller mode, WebRTC playback in a browser |
+
+#### Go libraries, file tools and examples
+
+| Project | What it does |
+|---|---|
+| [vdk](https://github.com/deepch/vdk) | The libraries behind the streams: RTSP, RTMP, SRT, MP4, MPEG-TS, WebRTC |
+| [onvif](https://github.com/deepch/onvif) | ONVIF client and local UI for discovery, profiles, events and playback |
+| [mp4-recovery-tools](https://github.com/deepch/mp4-recovery-tools) | Repairs a broken MP4 and reports what was dropped |
+| [mkv_test](https://github.com/deepch/mkv_test) | Fixed-path example of remuxing Matroska into MP4 with vdk |
 
 ---
 
@@ -81,7 +82,7 @@ Protocols: RTSP · RTMP · SRT · WebRTC (WHIP/WHEP) · HLS / LL-HLS · fMP4 · 
 
 ### Writing
 
-I write in **English**, both code and text: READMEs, design notes, and how-tos for every repository here.
+I write new documentation in **English**. For translations, use the language links at the top of each project’s README.
 
 ---
 
